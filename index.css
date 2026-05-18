@@ -1,0 +1,106 @@
+
+.menu {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.navbar ul {
+display: flex;  
+list-style: none;
+margin: 0;
+ padding: 0;
+}   
+
+.navbar ul li {
+   margin-left: 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+video {
+    width: 100vw;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.autos_deportivo {
+    padding: 50px;
+    color: white;
+}
+
+.autos_deportivo h2 {
+    margin-bottom: 20px;
+}
+
+.bloque-contenido {
+    display: flex;
+    align-items: center;
+    gap: 50px; 
+}
+
+.bloque-contenido p {
+    flex: 0 0 400px;
+    font-size: 20px;
+    margin: 0;
+}
+
+.autosimg {
+    flex: 1;
+}
+
+.autosimg img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    display: block;
+    border-radius: 10px;}
+
+
+.footer {
+    background-color: #111;
+    padding: 40px 20px;
+    margin-top: 50px; 
+    border-top: 1px solid #333;
+}
+
+.footerCont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.footerCont p{
+    font-size: 14px;
+    color: #888;
+}
+
+.r_social {
+    display: flex;
+    gap: 25px;
+}
+
+.bton_red {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    transition: color 0.3s ease; 
+}
+
+.bton_red:hover {
+    color: #767171;
+}
+.esq {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 120vh;
+}

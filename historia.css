@@ -1,0 +1,40 @@
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.historia-section {
+    max-width: 900px; 
+    margin: 50px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.titulo-historia {
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+    color: #e6b31e;
+}
+
+
+.texto-historia {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #cccccc;
+    text-align: justify;
+    margin-bottom: 40px;
+}
+
+
+.imagen-historia {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(230, 179, 30, 0.2);
+   
+}
+
+
